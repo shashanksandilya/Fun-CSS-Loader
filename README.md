@@ -7,3 +7,6 @@ A four-ring loading animation made with only HTML, SVG and CSS.
 - Drawing arcs with SVG circles and `stroke-dasharray`
 - Animating with `@keyframes`
 - Using `ease-in-out`, `alternate` and `animation-delay`
+## Preview
+
+![Loader demo](loader.gif)
