@@ -1,0 +1,31 @@
+body{
+    background: #f8f9fa;
+    text-align: center;
+    font-family: sans-serif;
+}
+.ring{
+    fill: none;
+    stroke-width: 2;
+    stroke-dasharray: 60 40;
+    transform-origin: center;
+    animation: spin 1.5s ease-in-out infinite alternate;
+}
+.blue{
+    stroke: #6366f1;
+}
+.dark{
+    stroke: #444;
+}
+@keyframes spin {
+    to {transform: rotate(-360deg);}
+    
+}
+.r2{
+    animation-delay: -0.15s;
+}
+.r3{
+    animation-delay: -0.20s;
+}
+.r4{
+    animation-delay: -0.25s;
+}
